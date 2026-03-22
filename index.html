@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contrato</title>
+   <style>
+    body{
+    font-family: 'Segoe UI',sans-serif;
+    background-color: #f0f0f0;
+    color: #fff;
+    padding: 20px;
+    }
+    .container{
+       background: #1c1c1c;
+         padding: 30px;
+            border-radius: 12px;
+            max-width: 700px;
+            margin: auto;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    }
+    h1{
+        text-align: center;
+        margin-bottom: 5px;
+    }
+    h2 {
+  border-bottom: 1px solid #444;
+  padding-bottom: 5px;
+  margin-top: 25px;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #2c2c2c;
+  color: white;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+small {
+  color: #aaa;
+}
+
+hr {
+  border: 0.5px solid #333;
+  margin: 20px 0;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>CONTRATO DE LOCAÇÃO</h1>
+<p style="text-align:center;">Pegue e Monte - Kit Completo</p>
+
+<hr>
+
+<p><strong>Responsável:</strong> JAQUELINE MARIA FERREIRA SOUZA</p>
+<p><strong>WhatsApp:</strong> (11) 98137-4641</p>
+<p><strong>CPF:</strong> 040.608.453-02</p>
+<P><strong>Email:</strong> jaquelinesouza3088@gmail.com</P>
+
+<hr>
+
+<h2>DADOS DO CLIENTE</h2>
+
+<input placeholder="Nome completo" id="nome">
+<input placeholder="CPF" id="cpf">
+<input placeholder="Telefone" id="telefone">
+<input placeholder="Endereço do evento" id="endereco">
+
+<h2>PERÍODO DA LOCAÇÃO</h2>
+
+<label>Data de retirada:</label>
+<input type="date" id="retirada">
+
+<label>Data de devolução:</label>
+<input type="date" id="devolucao">
+
+<h2>VALOR DA LOCAÇÃO</h2>
+<input placeholder="Valor total (R$)" id="valor">
+
+<h2>FORMA DE PAGAMENTO</h2>
+<p>o pagamento sera realizado da seguinte forma:</p>
+<ul>
+  <li>30% no momento da reserva,dependendo do valor do kit</li>
+  <li>70% restante no dia da retirada</li>
+</ul>
+<p>O pagamento pode ser feito via transferência bancária, PIX ou cartão.</p>
+<p>em caso de cancelamento, o valor do sinal não sera devolvido.</p>
+
+<h2>DESCRIÇÃO DO KIT</h2>
+
+<p>
+Kit Pegue e Monte contendo painel decorativo, itens de festa e acessórios conforme combinado.
+</p>
+
+<h2>TERMOS</h2>
+
+<p>
+O cliente se responsabiliza pela conservação dos itens, devendo devolver nas mesmas condições recebidas.
+Em caso de danos ou perda, será cobrado o valor correspondente.
+</p>
+
+<p>
+A devolução deverá ocorrer na data combinada. Atrasos poderão gerar cobrança adicional.
+</p>
+
+<small>
+Ao continuar, você concorda com os termos deste contrato.
+</small>
+
+<button onclick="assinar()">ASSINAR CONTRATO</button>
+
+</div>
+
+<script>
+function assinar() {
+  let nome = document.getElementById("nome").value;
+
+  if(nome === "") {
+    alert("Preencha seu nome!");
+    return;
+  }
+
+  alert("Redirecionando para assinatura...");
+
+  window.location.href = "COLE_AQUI_SEU_LINK_DO_ZAPSIGN";
+}
+</script>
+
+</body>
+</html>
